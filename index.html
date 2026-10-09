@@ -1,0 +1,116 @@
+---
+layout: page
+title: Selected work
+---
+<link rel="stylesheet" href="{{ '/portfolio.css' | relative_url }}">
+
+<div class="portfolio">
+  <section class="portfolio-intro" aria-labelledby="intro-title">
+    <p class="portfolio-kicker">Independent projects / 2026</p>
+    <h2 id="intro-title">Built to solve a problem.<br>Kept interesting along the way.</h2>
+    <p>A collection of developer tools, small web experiences, and experiments.</p>
+  </section>
+
+  <section aria-labelledby="featured-title">
+    <div class="section-heading">
+      <h2 id="featured-title">Featured project</h2>
+      <span>01 / 04</span>
+    </div>
+    <article class="project-feature">
+      <div class="feature-copy">
+        <p class="project-type">VS Code extension / TypeScript</p>
+        <h3>RubyNavigate</h3>
+        <p>Jump to Ruby classes, modules, constants, Rails scopes, and methods by their fully qualified names, even in
+          large workspaces.</p>
+        <div class="project-links">
+          <a href="https://github.com/nkalaitzian/rubynavigate">Source code <span aria-hidden="true">↗</span></a>
+          <a href="https://marketplace.visualstudio.com/items?itemName=pastouris.rubynavigate">VS Code Marketplace <span
+              aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="feature-art" href="https://github.com/nkalaitzian/rubynavigate" aria-label="RubyNavigate on GitHub">
+        <span>Navigate Ruby, faster</span>
+      </a>
+    </article>
+  </section>
+
+  <section aria-labelledby="projects-title">
+    <div class="section-heading">
+      <h2 id="projects-title">More things I've made</h2>
+      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="project-grid">
+      <article class="project-card project-card--valentine">
+        <a class="card-art card-art--heart" href="https://github.com/nkalaitzian/Valentine-s-Day-2026"
+          aria-label="Valentine's Day Page on GitHub">
+          <span>yes / no / maybe</span>
+        </a>
+        <div class="card-copy">
+          <p class="project-type">Interactive web / HTML, CSS, JavaScript</p>
+          <h3><a href="https://github.com/nkalaitzian/Valentine-s-Day-2026">Valentine's Day Page</a></h3>
+          <p>A playful multilingual page with animated interactions and accessibility controls.</p>
+          <div class="card-links">
+            <a href="https://nkalaitzian.github.io/Valentine-s-Day-2026/">Live page <span
+                aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--numbers">
+        <a class="card-art card-art--numbers" href="https://github.com/nkalaitzian/numbers_game_live"
+          aria-label="Numbers Game on GitHub">
+          <span class="number-mark">07 <i>→</i> 20</span>
+          <span>order matters</span>
+        </a>
+        <div class="card-copy">
+          <p class="project-type">Browser game / JavaScript</p>
+          <h3><a href="https://github.com/nkalaitzian/numbers_game_live">Numbers Game</a></h3>
+          <p>Place twenty random numbers into a list in the right order. One wrong move ends the run.</p>
+          <div class="card-links">
+            <a href="https://nkalaitzian.github.io/numbers_game_live/">Live page <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--password">
+        <a class="card-art card-art--vault" href="https://github.com/nkalaitzian/Password-Master"
+          aria-label="Password Master on GitHub">
+          <span class="vault-mark" aria-hidden="true">+</span>
+          <span>local vault / AES</span>
+        </a>
+        <div class="card-copy">
+          <p class="project-type">Desktop utility / Java</p>
+          <h3><a href="https://github.com/nkalaitzian/Password-Master">Password Master</a></h3>
+          <p>A login manager with encrypted storage and a built-in password generator.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="repo-section" aria-labelledby="more-title">
+    <div class="repo-heading">
+      <h2 id="more-title">More experiments</h2>
+      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="repo-grid" id="github-projects" data-username="{{ site.data.github.username | escape }}"
+      data-exclusions='{{ site.data.github.exclude | jsonify | escape }}' aria-live="polite" aria-busy="true">
+      <p class="repo-status" role="status">Loading repositories...</p>
+    </div>
+    <noscript>
+      <p class="repo-status">Enable JavaScript to see the latest repositories, or <a
+          href="https://github.com/nkalaitzian?tab=repositories">browse them on GitHub</a>.</p>
+    </noscript>
+  </section>
+
+  <section class="support-section" aria-labelledby="support-title">
+    <div class="support-copy">
+      <p class="portfolio-kicker">Support independent projects</p>
+      <h2 id="support-title">Enjoyed something here?</h2>
+      <p>Buy me a coffee on Ko-fi.</p>
+    </div>
+    <a class="support-link" href="https://ko-fi.com/pastouris">Visit my Ko-fi <span aria-hidden="true">↗</span></a>
+  </section>
+</div>
+
+<script src="{{ '/assets/js/github-projects.js' | relative_url }}" defer></script>

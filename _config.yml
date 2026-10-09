@@ -1,14 +1,32 @@
-remote_theme: pages-themes/leap-day@v0.2.0
-# https://github.com/pages-themes/leap-day
-# Other themes:https://pages.github.com/themes/
-# https://github.com/pages-themes/architect
-# https://github.com/pages-themes/hacker
+theme: jekyll-theme-chirpy
 plugins:
-- jekyll-remote-theme
-title: Github Projects
-logo: https://upload.wikimedia.org/wikipedia/en/a/a6/Bender_Rodriguez.png
-description: Test
-show_downloads: false
+- jekyll-seo-tag
+- jekyll-paginate
+- jekyll-archives
+- jekyll-sitemap
+- jekyll-redirect-from
+- jekyll-include-cache
+title: Projects
+tagline: Tools, experiments, and playful web projects
+description: A portfolio of software projects and experiments by nkalaitzian.
+url: https://nkalaitzian.github.io
+baseurl: /portfolio
+lang: en
+avatar: https://avatars.githubusercontent.com/u/8267313?v=4
 github:
-  zip_url: http://example.com/download.zip
-  another_url: http://example.com/download_2.zip
+  username: nkalaitzian
+social:
+  name: nkalaitzian
+  links:
+    - https://github.com/nkalaitzian
+theme_mode: dark
+collections:
+  tabs:
+    output: true
+    sort_by: order
+defaults:
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
