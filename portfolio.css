@@ -335,6 +335,39 @@
   }
 }
 
+.portfolio .card-art--subtitles { background-color: #1d1a33; }
+
+.portfolio .mock--screen {
+  aspect-ratio: 16 / 9;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0.8rem 0.5rem;
+  border-radius: 10px;
+  background: linear-gradient(#3b3566, #0d0c18);
+  text-align: center;
+}
+
+.portfolio .mock--screen b {
+  color: #ffe66d;
+  font-size: 0.95rem;
+}
+
+.portfolio .project-card--wide {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.portfolio .project-card--wide .card-copy {
+  align-self: center;
+}
+
+@media (max-width: 650px) {
+  .portfolio .project-card--wide {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
 
   .portfolio *,
@@ -490,20 +523,26 @@ article:has(.portfolio)>.dynamic-title,
   border: 1px dashed var(--portfolio-lime);
 }
 
-.portfolio .project-card--wide {
+.portfolio .card-art--dungeon { background-color: #2a1d12; }
+
+.portfolio .mock-hand {
   display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4rem;
+  margin-bottom: 0.3rem;
 }
 
-.portfolio .project-card--wide .card-copy {
-  align-self: center;
-}
-
-@media (max-width: 650px) {
-  .portfolio .project-card--wide {
-    grid-template-columns: 1fr;
-  }
+.portfolio .mock-hand i {
+  display: flex;
+  aspect-ratio: 5 / 7;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #f1e3c6;
+  color: #5a2d17;
+  font-size: 1.1rem;
+  font-style: normal;
 }
 
 @media (prefers-reduced-motion: reduce) {
