@@ -6,7 +6,7 @@ plugins:
 - jekyll-sitemap
 - jekyll-redirect-from
 - jekyll-include-cache
-title: Projects
+title: Nikos Kalaitzian
 tagline: Tools, experiments, and playful web projects
 description: A portfolio of software projects and experiments by nkalaitzian.
 url: https://nkalaitzian.github.io
@@ -16,10 +16,11 @@ avatar: https://avatars.githubusercontent.com/u/8267313?v=4
 github:
   username: nkalaitzian
 social:
-  name: nkalaitzian
+  name: Nikos Kalaitzian
   links:
     - https://github.com/nkalaitzian
 theme_mode: dark
+social_preview_image: /assets/img/social-preview.png
 collections:
   tabs:
     output: true

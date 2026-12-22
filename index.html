@@ -25,12 +25,10 @@ title: Selected work
         </div>
       </div>
       <a class="feature-art card-art--dungeon" href="https://github.com/nkalaitzian/torchdeck" aria-label="Torchdeck on GitHub">
-          <span class="mock mock--cards" aria-hidden="true">
-            <span class="mock-hand">
-              <i>&#9760;<b>11</b></i><i>&#9876;<b>7</b></i><i>&#9829;<b>5</b></i><i>&#9760;<b>4</b></i>
-            </span>
-            <span class="mock-next">Health <b>14 / 20</b></span>
-          </span>
+          <span class="shots" aria-hidden="true">
+          <span style="background-image: url('{{ '/assets/img/torchdeck-home.png' | relative_url }}')"></span>
+          <span style="background-image: url('{{ '/assets/img/torchdeck-dungeon.png' | relative_url }}')"></span>
+        </span>
       </a>
     </article>
     <article class="project-feature">
@@ -138,6 +136,7 @@ title: Selected work
       <a href="https://github.com/nkalaitzian?tab=repositories">All repositories</a>
     </div>
     <div class="repo-grid" id="github-projects" data-username="{{ site.data.github.username | escape }}"
+      data-descriptions='{{ site.data.github.descriptions | jsonify | escape }}'
       data-exclusions='{{ site.data.github.exclude | jsonify | escape }}' aria-live="polite" aria-busy="true">
       <p class="repo-status" role="status">Loading repositories...</p>
     </div>

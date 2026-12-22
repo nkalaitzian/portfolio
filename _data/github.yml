@@ -9,3 +9,9 @@ exclude:
   - password-master
   - giannis-best-of
   - ssh-client
+  - auto-backup
+  - hash-functions
+# Used instead of the GitHub description.
+descriptions:
+  coding-challenges: Solutions to Project Euler and Advent of Code puzzles.
+  pmw-archive-stremio-addon: A Stremio addon that streams content from archive.wubby.tv.

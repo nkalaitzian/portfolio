@@ -7,6 +7,8 @@
     JSON.parse(container.dataset.exclusions || "[]").map((name) => name.toLowerCase())
   );
 
+  const descriptions = JSON.parse(container.dataset.descriptions || "{}");
+
   function showStatus(message, includeProfileLink = false) {
     const status = document.createElement("p");
     status.className = "repo-status";
@@ -35,7 +37,7 @@
 
     const description = document.createElement("p");
     description.className = "repo-card__description";
-    description.textContent = repository.description || "A public project on GitHub.";
+    description.textContent = descriptions[repository.name.toLowerCase()] || repository.description || "A public project on GitHub.";
 
     const links = document.createElement("div");
     links.className = "repo-card__links";
