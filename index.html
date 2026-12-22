@@ -6,15 +6,13 @@ title: Selected work
 
 <div class="portfolio">
   <section class="portfolio-intro" aria-labelledby="intro-title">
-    <p class="portfolio-kicker">Independent projects / 2026</p>
-    <h2 id="intro-title">Built to solve a problem.<br>Kept interesting along the way.</h2>
+    <h1 id="intro-title"><span>Built to solve a problem.</span> <span>Kept interesting along the way.</span></h1>
     <p>A collection of developer tools, small web experiences, and experiments.</p>
   </section>
 
   <section aria-labelledby="featured-title">
     <div class="section-heading">
       <h2 id="featured-title">Featured project</h2>
-      <span>01 / 04</span>
     </div>
     <article class="project-feature">
       <div class="feature-copy">
@@ -23,13 +21,12 @@ title: Selected work
         <p>Jump to Ruby classes, modules, constants, Rails scopes, and methods by their fully qualified names, even in
           large workspaces.</p>
         <div class="project-links">
-          <a href="https://github.com/nkalaitzian/rubynavigate">Source code <span aria-hidden="true">↗</span></a>
-          <a href="https://marketplace.visualstudio.com/items?itemName=pastouris.rubynavigate">VS Code Marketplace <span
-              aria-hidden="true">↗</span></a>
+          <a href="https://github.com/nkalaitzian/rubynavigate">Source code</a>
+          <a href="https://marketplace.visualstudio.com/items?itemName=pastouris.rubynavigate">VS Code Marketplace</a>
         </div>
       </div>
       <a class="feature-art" href="https://github.com/nkalaitzian/rubynavigate" aria-label="RubyNavigate on GitHub">
-        <span>Navigate Ruby, faster</span>
+        <span class="feature-logo" aria-hidden="true"></span>
       </a>
     </article>
   </section>
@@ -37,46 +34,57 @@ title: Selected work
   <section aria-labelledby="projects-title">
     <div class="section-heading">
       <h2 id="projects-title">More things I've made</h2>
-      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories</a>
     </div>
     <div class="project-grid">
       <article class="project-card project-card--valentine">
         <a class="card-art card-art--heart" href="https://github.com/nkalaitzian/Valentine-s-Day-2026"
           aria-label="Valentine's Day Page on GitHub">
-          <span>yes / no / maybe</span>
+          <span class="mock mock--ask" aria-hidden="true">
+            <span class="mock-heart">&#9829;</span>
+            <b>Will you be my Valentine?</b>
+            <span class="mock-buttons"><i>Yes</i><i>No</i></span>
+          </span>
         </a>
         <div class="card-copy">
           <p class="project-type">Interactive web / HTML, CSS, JavaScript</p>
           <h3><a href="https://github.com/nkalaitzian/Valentine-s-Day-2026">Valentine's Day Page</a></h3>
           <p>A playful multilingual page with animated interactions and accessibility controls.</p>
           <div class="card-links">
-            <a href="https://nkalaitzian.github.io/Valentine-s-Day-2026/">Live page <span
-                aria-hidden="true">↗</span></a>
+            <a href="https://nkalaitzian.github.io/Valentine-s-Day-2026/">Live page</a>
           </div>
         </div>
       </article>
 
       <article class="project-card project-card--numbers">
-        <a class="card-art card-art--numbers" href="https://github.com/nkalaitzian/numbers_game_live"
-          aria-label="Numbers Game on GitHub">
-          <span class="number-mark">07 <i>→</i> 20</span>
-          <span>order matters</span>
+        <a class="card-art card-art--numbers" href="https://github.com/nkalaitzian/numero"
+          aria-label="Numero on GitHub">
+          <span class="mock mock--slots" aria-hidden="true">
+            <span class="mock-next">Next number <b>512</b></span>
+            <span class="mock-slot">1<b>48</b></span>
+            <span class="mock-slot">2<b>203</b></span>
+            <span class="mock-slot is-open">3</span>
+            <span class="mock-slot">4<b>761</b></span>
+          </span>
         </a>
         <div class="card-copy">
           <p class="project-type">Browser game / JavaScript</p>
-          <h3><a href="https://github.com/nkalaitzian/numbers_game_live">Numbers Game</a></h3>
+          <h3><a href="https://github.com/nkalaitzian/numero">Numero</a></h3>
           <p>Place twenty random numbers into a list in the right order. One wrong move ends the run.</p>
           <div class="card-links">
-            <a href="https://nkalaitzian.github.io/numbers_game_live/">Live page <span aria-hidden="true">↗</span></a>
+            <a href="https://nkalaitzian.github.io/numero/">Live page</a>
           </div>
         </div>
       </article>
 
-      <article class="project-card project-card--password">
+      <article class="project-card project-card--password project-card--wide">
         <a class="card-art card-art--vault" href="https://github.com/nkalaitzian/Password-Master"
           aria-label="Password Master on GitHub">
-          <span class="vault-mark" aria-hidden="true">+</span>
-          <span>local vault / AES</span>
+          <span class="mock mock--vault" aria-hidden="true">
+            <span class="mock-row"><b>email</b><small>••••••••••</small></span>
+            <span class="mock-row"><b>github</b><small>••••••••••••</small></span>
+            <span class="mock-row"><b>bank</b><small>•••••••••</small></span>
+          </span>
         </a>
         <div class="card-copy">
           <p class="project-type">Desktop utility / Java</p>
@@ -91,7 +99,7 @@ title: Selected work
   <section class="repo-section" aria-labelledby="more-title">
     <div class="repo-heading">
       <h2 id="more-title">More experiments</h2>
-      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/nkalaitzian?tab=repositories">All repositories</a>
     </div>
     <div class="repo-grid" id="github-projects" data-username="{{ site.data.github.username | escape }}"
       data-exclusions='{{ site.data.github.exclude | jsonify | escape }}' aria-live="polite" aria-busy="true">
@@ -105,11 +113,10 @@ title: Selected work
 
   <section class="support-section" aria-labelledby="support-title">
     <div class="support-copy">
-      <p class="portfolio-kicker">Support independent projects</p>
       <h2 id="support-title">Enjoyed something here?</h2>
       <p>Buy me a coffee on Ko-fi.</p>
     </div>
-    <a class="support-link" href="https://ko-fi.com/pastouris">Visit my Ko-fi <span aria-hidden="true">↗</span></a>
+    <a class="support-link" href="https://ko-fi.com/pastouris">Visit my Ko-fi</a>
   </section>
 </div>
 
