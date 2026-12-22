@@ -138,6 +138,10 @@
   font-size: 0.78rem;
 }
 
+.portfolio .project-feature+.project-feature {
+  margin-top: 1rem;
+}
+
 .portfolio .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
