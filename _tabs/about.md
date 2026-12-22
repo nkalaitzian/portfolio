@@ -11,7 +11,7 @@ I build developer tools, small web experiences, and experiments. This portfolio 
 
 ## Contact
 
-Email me at [nikoskalai@gmail.com](mailto:nikoskalai@gmail.com), or find me [on GitHub](https://github.com/nkalaitzian).
+Find me [on GitHub](https://github.com/nkalaitzian).
 
 ## Support
 
